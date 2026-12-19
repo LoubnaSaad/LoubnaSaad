@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="Retail Analytics Pipeline" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<g><rect x="2" y="2" width="396" height="176" rx="14" fill="#ffffff" stroke="#e3e6eb" stroke-width="1.6"/><rect x="2" y="2" width="8" height="176" rx="4" fill="#1f7a6e"/>
+<text x="28" y="40" font-size="19" fill="#1b1f27" font-weight="700" text-anchor="start" >Retail Analytics Pipeline</text>
+<text x="28" y="70" font-size="14" fill="#5b6472" font-weight="400" text-anchor="start" >PostgreSQL star schema, Python ETL,</text>
+<text x="28" y="92" font-size="14" fill="#5b6472" font-weight="400" text-anchor="start" >ML customer segments and a Power BI</text>
+<text x="28" y="114" font-size="14" fill="#5b6472" font-weight="400" text-anchor="start" >dashboard.</text>
+<text x="28" y="154" font-size="13" fill="#1f7a6e" font-weight="600" text-anchor="start" >PostgreSQL · Python · XGBoost · Power BI</text>
+<path d="M358,142 L368,150 L358,158" fill="none" stroke="#1f7a6e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></path>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2500;1" dur="0.800s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.2500;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1" dur="0.800s" begin="0s" fill="freeze"/></g></svg>
